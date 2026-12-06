@@ -52,6 +52,21 @@ Binary Search automatically sorts the array before starting the search.
 
 The application also includes an information panel with descriptions of the implemented algorithms and their time complexities.
 
+## Screenshots
+
+### Main Menu
+![Main Menu](screenshots/Menu.png)
+
+### Sorting Algorithms
+
+![Sorting Algorithms](screenshots/sort.png)
+
+### Graph Algorithms
+![Graph Algorithms](screenshots/graph.png)
+
+### Search Algorithms
+![Search Algorithms](screenshots/search.png)
+
 ## Technologies
 
 - Java 21
